@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 
 ---
 
-## `01 // SYSTEM.IDENTITY`
+## `SYSTEM.IDENTITY`
 
 ```javascript
 const yini = {
@@ -65,7 +65,7 @@ const yini = {
 };
 ```
 
-## `02 // ABOUT.ME`
+## `ABOUT.ME`
 
 ```bash
 $ whoami
@@ -89,7 +89,7 @@ $ cat /etc/engineering-philosophy
 
 Understand the problem. Architect the solution. Build the product. Ship it. Iterate.
 
-## `03 // PROJECT.NODES`
+## `PROJECT.NODES`
 
 > Active systems and initiatives within my development ecosystem.
 
@@ -137,7 +137,7 @@ A developer-focused initiative designed to help African builders move from ideas
 - Mentorship and ecosystem exposure.
 - Hackathons and early-stage product incubation.
 
-## `04 // TECH.INVENTORY`
+## `TECH.INVENTORY`
 
 ```bash
 $ ls -la /skills
@@ -178,7 +178,7 @@ $ ls -la /skills
 ![Postman](https://img.shields.io/badge/Postman-20232a?style=flat-square&logo=postman)
 ![Linux](https://img.shields.io/badge/Linux-20232a?style=flat-square&logo=linux)
 
-## `05 // GITHUB.ANALYTICS`
+## `GITHUB.ANALYTICS`
 
 <div align="center">
 
@@ -190,7 +190,7 @@ $ ls -la /skills
 
 </div>
 
-## `06 // ECOSYSTEM.ACTIVITY`
+## `ECOSYSTEM.ACTIVITY`
 
 ```bash
 $ systemctl status ecosystem-contributions
@@ -211,7 +211,7 @@ Areas of involvement:
 
 I am particularly interested in creating pathways for African developers to participate in global technology ecosystems and build products with real-world impact.
 
-## `07 // CURRENT.TRANSMISSIONS`
+## `CURRENT.TRANSMISSIONS`
 
 ```bash
 $ find /interests -type f
@@ -224,7 +224,7 @@ $ find /interests -type f
 - Developer tooling and infrastructure.
 - Startup development and technology entrepreneurship.
 
-## `08 // CONNECT.INTERFACE`
+## `CONNECT.INTERFACE`
 
 <div align="center">
 
