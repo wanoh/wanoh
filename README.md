@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,45:172554,100:0891b2&height=200&section=header&text=HUSSEIN%20SUHUYINI&fontSize=42&fontColor=ffffff&fontAlignY=38&%20%7C%20SOFTWARE%20ARCHITECT%20%7C%SOFTWARE%20ENGINEER&descAlignY=58&descSize=13" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,45:172554,100:0891b2&height=200&section=header&text=HUSSEIN%20SUHUYINI&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=FOUNDER%20%7C%20SOFTWARE%20ARCHITECT%20%7C%SOFTWARE%20ENGINEER&descAlignY=58&descSize=13" width="100%" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-wanoh-181717?style=flat-square&logo=github)](https://github.com/wanoh)
 [![Location](https://img.shields.io/badge/LOCATION-GHANA-0891b2?style=flat-square)](https://github.com/wanoh)
