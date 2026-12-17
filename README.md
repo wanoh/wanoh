@@ -73,9 +73,9 @@ $ whoami
 
 I'm Hussein Suhuyini, also known as Yini — a software engineer, architect and founder based in Ghana.
 
-With over five years of experience across software development and emerging technologies, I work at the intersection of engineering, product development and innovation.
+With close to a decade of experience across software development and emerging technologies, I work at the intersection of engineering, product development and innovation.
 
-My journey spans full-stack application development, blockchain infrastructure, fintech and decentralized applications.
+My journey spans web and mobile application development, blockchain infrastructure, fintech and decentralized applications.
 
 I'm the founder of **KayabaLabs**, a West African software R&D lab focused on developing technology products, nurturing engineering talent and exploring emerging technologies.
 
